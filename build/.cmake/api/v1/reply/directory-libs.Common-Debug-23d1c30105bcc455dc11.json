@@ -1,0 +1,104 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"INSTALL"
+		],
+		"files" : 
+		[
+			"libs/Common/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 20,
+				"parent" : 0
+			}
+		]
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "/usr/local/lib/OpenMVS",
+			"paths" : 
+			[
+				"lib/libCommon.a"
+			],
+			"targetId" : "Common::@d8329d7be5c0ae6550d0",
+			"targetIndex" : 0,
+			"type" : "target"
+		},
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "/usr/local/include/OpenMVS/Common",
+			"paths" : 
+			[
+				"libs/Common/AABB.h",
+				"libs/Common/AABB.inl",
+				"libs/Common/AutoEstimator.h",
+				"libs/Common/AutoPtr.h",
+				"libs/Common/Common.h",
+				"libs/Common/Config.h",
+				"libs/Common/ConfigTable.h",
+				"libs/Common/CriticalSection.h",
+				"libs/Common/EventQueue.h",
+				"libs/Common/FastDelegate.h",
+				"libs/Common/FastDelegateBind.h",
+				"libs/Common/FastDelegateCPP11.h",
+				"libs/Common/File.h",
+				"libs/Common/Filters.h",
+				"libs/Common/HTMLDoc.h",
+				"libs/Common/HalfFloat.h",
+				"libs/Common/Hash.h",
+				"libs/Common/Line.h",
+				"libs/Common/Line.inl",
+				"libs/Common/LinkLib.h",
+				"libs/Common/List.h",
+				"libs/Common/Log.h",
+				"libs/Common/MemFile.h",
+				"libs/Common/OBB.h",
+				"libs/Common/OBB.inl",
+				"libs/Common/Octree.h",
+				"libs/Common/Octree.inl",
+				"libs/Common/Plane.h",
+				"libs/Common/Plane.inl",
+				"libs/Common/Queue.h",
+				"libs/Common/Random.h",
+				"libs/Common/Ray.h",
+				"libs/Common/Ray.inl",
+				"libs/Common/Rotation.h",
+				"libs/Common/Rotation.inl",
+				"libs/Common/SML.h",
+				"libs/Common/Sampler.inl",
+				"libs/Common/Semaphore.h",
+				"libs/Common/SharedPtr.h",
+				"libs/Common/Sphere.h",
+				"libs/Common/Sphere.inl",
+				"libs/Common/Streams.h",
+				"libs/Common/Strings.h",
+				"libs/Common/Thread.h",
+				"libs/Common/Timer.h",
+				"libs/Common/Types.h",
+				"libs/Common/Types.inl",
+				"libs/Common/Util.h",
+				"libs/Common/Util.inl",
+				"libs/Common/UtilCUDA.h"
+			],
+			"type" : "file"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "libs/Common",
+		"source" : "libs/Common"
+	}
+}

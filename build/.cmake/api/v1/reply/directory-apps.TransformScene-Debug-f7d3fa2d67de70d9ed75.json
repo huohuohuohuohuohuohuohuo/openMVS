@@ -1,0 +1,45 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"INSTALL"
+		],
+		"files" : 
+		[
+			"apps/TransformScene/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 11,
+				"parent" : 0
+			}
+		]
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "bin",
+			"destination" : "/usr/local/bin/OpenMVS",
+			"paths" : 
+			[
+				"bin/TransformScene"
+			],
+			"targetId" : "TransformScene::@c3a33076498f2f366c4a",
+			"targetIndex" : 13,
+			"type" : "target"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "apps/TransformScene",
+		"source" : "apps/TransformScene"
+	}
+}

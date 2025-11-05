@@ -1,0 +1,29 @@
+libs/MVS/CMakeFiles/MVS.dir/SceneDensify.cpp.o: \
+ /home/hx/HX/OpenMVS_projs4/openMVS/libs/MVS/SceneDensify.cpp \
+ /usr/include/stdc-predef.h \
+ /home/hx/HX/OpenMVS_projs4/openMVS/libs/MVS/Common.h \
+ /home/hx/HX/OpenMVS_projs4/openMVS/libs/MVS/Scene.h \
+ /home/hx/HX/OpenMVS_projs4/openMVS/libs/MVS/SceneDensify.h \
+ /home/hx/HX/OpenMVS_projs4/openMVS/libs/MVS/SemiGlobalMatcher.h \
+ /home/hx/HX/OpenMVS_projs4/openMVS/libs/MVS/DepthMap.h \
+ /home/hx/HX/OpenMVS_projs4/openMVS/libs/MVS/PointCloud.h \
+ /home/hx/HX/OpenMVS_projs4/openMVS/libs/MVS/Image.h \
+ /home/hx/HX/OpenMVS_projs4/openMVS/libs/MVS/Platform.h \
+ /home/hx/HX/OpenMVS_projs4/openMVS/libs/MVS/Camera.h \
+ /home/hx/HX/OpenMVS_projs4/openMVS/libs/MVS/Mesh.h \
+ /home/hx/HX/OpenMVS_projs4/openMVS/libs/MVS/PatchMatchCUDA.h \
+ /home/hx/HX/OpenMVS_projs4/openMVS/libs/MVS/../Math/TRWS/MRFEnergy.h \
+ /home/hx/HX/OpenMVS_projs4/openMVS/libs/MVS/../Math/TRWS/instances.h \
+ /home/hx/HX/OpenMVS_projs4/openMVS/libs/MVS/../Math/TRWS/typeBinary.h \
+ /usr/include/string.h /usr/include/assert.h /usr/include/features.h \
+ /home/hx/HX/OpenMVS_projs4/openMVS/libs/MVS/../Math/TRWS/typeBinaryFast.h \
+ /home/hx/HX/OpenMVS_projs4/openMVS/libs/MVS/../Math/TRWS/typePotts.h \
+ /home/hx/HX/OpenMVS_projs4/openMVS/libs/MVS/../Math/TRWS/typeGeneral.h \
+ /home/hx/HX/OpenMVS_projs4/openMVS/libs/MVS/../Math/TRWS/typeTruncatedLinear.h \
+ /home/hx/HX/OpenMVS_projs4/openMVS/libs/MVS/../Math/TRWS/typeTruncatedQuadratic.h \
+ /home/hx/HX/OpenMVS_projs4/openMVS/libs/MVS/../Math/TRWS/typeTruncatedLinear2D.h \
+ /home/hx/HX/OpenMVS_projs4/openMVS/libs/MVS/../Math/TRWS/typeTruncatedQuadratic2D.h \
+ /home/hx/HX/OpenMVS_projs4/openMVS/libs/MVS/../Math/TRWS/MRFEnergy.inl \
+ /home/hx/HX/OpenMVS_projs4/openMVS/libs/MVS/../Math/TRWS/minimize.inl \
+ /home/hx/HX/OpenMVS_projs4/openMVS/libs/MVS/../Math/TRWS/ordering.inl \
+ /home/hx/HX/OpenMVS_projs4/openMVS/libs/MVS/../Math/TRWS/treeProbabilities.inl

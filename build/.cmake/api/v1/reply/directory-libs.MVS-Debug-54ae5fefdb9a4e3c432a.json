@@ -1,0 +1,86 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"INSTALL"
+		],
+		"files" : 
+		[
+			"libs/MVS/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 66,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 72,
+				"parent" : 0
+			}
+		]
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "lib",
+			"paths" : 
+			[
+				"lib/pyOpenMVS.so"
+			],
+			"targetId" : "pyOpenMVS::@0592064f6b46eff0954b",
+			"targetIndex" : 14,
+			"type" : "target"
+		},
+		{
+			"backtrace" : 2,
+			"component" : "Unspecified",
+			"destination" : "/usr/local/lib/OpenMVS",
+			"paths" : 
+			[
+				"lib/libMVS.a"
+			],
+			"targetId" : "MVS::@0592064f6b46eff0954b",
+			"targetIndex" : 7,
+			"type" : "target"
+		},
+		{
+			"backtrace" : 2,
+			"component" : "Unspecified",
+			"destination" : "/usr/local/include/OpenMVS/MVS",
+			"paths" : 
+			[
+				"libs/MVS/Camera.h",
+				"libs/MVS/Common.h",
+				"libs/MVS/DepthMap.h",
+				"libs/MVS/Image.h",
+				"libs/MVS/Interface.h",
+				"libs/MVS/Mesh.h",
+				"libs/MVS/PatchMatchCUDA.h",
+				"libs/MVS/PatchMatchCUDA.inl",
+				"libs/MVS/Platform.h",
+				"libs/MVS/PointCloud.h",
+				"libs/MVS/RectsBinPack.h",
+				"libs/MVS/Scene.h",
+				"libs/MVS/SceneDensify.h",
+				"libs/MVS/SemiGlobalMatcher.h"
+			],
+			"type" : "file"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "libs/MVS",
+		"source" : "libs/MVS"
+	}
+}

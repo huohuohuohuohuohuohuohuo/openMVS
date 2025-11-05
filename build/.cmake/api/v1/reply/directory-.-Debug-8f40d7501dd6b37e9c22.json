@@ -1,0 +1,136 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"INSTALL"
+		],
+		"files" : 
+		[
+			"CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 272,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 278,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 292,
+				"parent" : 0
+			}
+		]
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "/usr/local/lib/cmake/OpenMVS",
+			"exportName" : "OpenMVSTargets",
+			"exportTargets" : 
+			[
+				{
+					"id" : "Common::@d8329d7be5c0ae6550d0",
+					"index" : 0
+				},
+				{
+					"id" : "Math::@05af96f615edbbac028a",
+					"index" : 8
+				},
+				{
+					"id" : "IO::@2c0293b5ece956bdcff0",
+					"index" : 2
+				},
+				{
+					"id" : "MVS::@0592064f6b46eff0954b",
+					"index" : 7
+				},
+				{
+					"id" : "InterfaceCOLMAP::@5359c8c977f468eba342",
+					"index" : 3
+				},
+				{
+					"id" : "InterfaceMetashape::@965d48c1297834841b8a",
+					"index" : 5
+				},
+				{
+					"id" : "InterfaceMVSNet::@61abcb7cb321a4a363c2",
+					"index" : 4
+				},
+				{
+					"id" : "InterfacePolycam::@d9c908fdeecda5133668",
+					"index" : 6
+				},
+				{
+					"id" : "DensifyPointCloud::@9633c932fbb4b36f90ad",
+					"index" : 1
+				},
+				{
+					"id" : "ReconstructMesh::@ad27c8a6b414211bc46d",
+					"index" : 9
+				},
+				{
+					"id" : "RefineMesh::@a9361847f935b3ce6d0f",
+					"index" : 10
+				},
+				{
+					"id" : "TextureMesh::@6606c7f02c0b301ff49a",
+					"index" : 12
+				},
+				{
+					"id" : "TransformScene::@c3a33076498f2f366c4a",
+					"index" : 13
+				},
+				{
+					"id" : "Tests::@943c6aa48747101c0efc",
+					"index" : 11
+				}
+			],
+			"paths" : 
+			[
+				"CMakeFiles/Export/_usr/local/lib/cmake/OpenMVS/OpenMVSTargets.cmake"
+			],
+			"type" : "export"
+		},
+		{
+			"backtrace" : 2,
+			"component" : "Unspecified",
+			"destination" : "/usr/local/include/OpenMVS",
+			"paths" : 
+			[
+				"build/ConfigLocal.h"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 3,
+			"component" : "Unspecified",
+			"destination" : "/usr/local/lib/cmake/OpenMVS",
+			"paths" : 
+			[
+				"build/OpenMVSConfig.cmake",
+				"build/OpenMVSConfigVersion.cmake"
+			],
+			"type" : "file"
+		}
+	],
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	}
+}

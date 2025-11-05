@@ -1,0 +1,45 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"INSTALL"
+		],
+		"files" : 
+		[
+			"apps/ReconstructMesh/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 11,
+				"parent" : 0
+			}
+		]
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "bin",
+			"destination" : "/usr/local/bin/OpenMVS",
+			"paths" : 
+			[
+				"bin/ReconstructMesh"
+			],
+			"targetId" : "ReconstructMesh::@ad27c8a6b414211bc46d",
+			"targetIndex" : 9,
+			"type" : "target"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "apps/ReconstructMesh",
+		"source" : "apps/ReconstructMesh"
+	}
+}

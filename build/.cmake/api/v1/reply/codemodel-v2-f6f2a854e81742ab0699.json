@@ -1,0 +1,497 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						6,
+						18
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-8f40d7501dd6b37e9c22.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8.2"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						15
+					]
+				},
+				{
+					"build" : "libs",
+					"childIndexes" : 
+					[
+						2,
+						3,
+						4,
+						5
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-libs-Debug-5a50d36fca551716ab0b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8.2"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "libs"
+				},
+				{
+					"build" : "libs/Common",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-libs.Common-Debug-23d1c30105bcc455dc11.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8.2"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 0,
+					"source" : "libs/Common",
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"build" : "libs/Math",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-libs.Math-Debug-6bd204e5626200a2980a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8.2"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 0,
+					"source" : "libs/Math",
+					"targetIndexes" : 
+					[
+						8
+					]
+				},
+				{
+					"build" : "libs/IO",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-libs.IO-Debug-b3b4268fc485240d2c73.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8.2"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 0,
+					"source" : "libs/IO",
+					"targetIndexes" : 
+					[
+						2
+					]
+				},
+				{
+					"build" : "libs/MVS",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-libs.MVS-Debug-54ae5fefdb9a4e3c432a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8.2"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 0,
+					"source" : "libs/MVS",
+					"targetIndexes" : 
+					[
+						7,
+						14
+					]
+				},
+				{
+					"build" : "apps",
+					"childIndexes" : 
+					[
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-apps-Debug-76fddd1453400e648719.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8.2"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "apps"
+				},
+				{
+					"build" : "apps/InterfaceCOLMAP",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-apps.InterfaceCOLMAP-Debug-dcbbb64310799ca9bba8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8.2"
+					},
+					"parentIndex" : 6,
+					"projectIndex" : 0,
+					"source" : "apps/InterfaceCOLMAP",
+					"targetIndexes" : 
+					[
+						3
+					]
+				},
+				{
+					"build" : "apps/InterfaceMetashape",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-apps.InterfaceMetashape-Debug-1b49b6de8ca1721b06af.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8.2"
+					},
+					"parentIndex" : 6,
+					"projectIndex" : 0,
+					"source" : "apps/InterfaceMetashape",
+					"targetIndexes" : 
+					[
+						5
+					]
+				},
+				{
+					"build" : "apps/InterfaceMVSNet",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-apps.InterfaceMVSNet-Debug-d60f893e2d885727193b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8.2"
+					},
+					"parentIndex" : 6,
+					"projectIndex" : 0,
+					"source" : "apps/InterfaceMVSNet",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "apps/InterfacePolycam",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-apps.InterfacePolycam-Debug-a62e1a247ddb2571f75f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8.2"
+					},
+					"parentIndex" : 6,
+					"projectIndex" : 0,
+					"source" : "apps/InterfacePolycam",
+					"targetIndexes" : 
+					[
+						6
+					]
+				},
+				{
+					"build" : "apps/DensifyPointCloud",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-apps.DensifyPointCloud-Debug-9f5677f2ebf7a6777290.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8.2"
+					},
+					"parentIndex" : 6,
+					"projectIndex" : 0,
+					"source" : "apps/DensifyPointCloud",
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"build" : "apps/ReconstructMesh",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-apps.ReconstructMesh-Debug-e0caf18d53bcdb61c11f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8.2"
+					},
+					"parentIndex" : 6,
+					"projectIndex" : 0,
+					"source" : "apps/ReconstructMesh",
+					"targetIndexes" : 
+					[
+						9
+					]
+				},
+				{
+					"build" : "apps/RefineMesh",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-apps.RefineMesh-Debug-7a792128e2c165ac1511.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8.2"
+					},
+					"parentIndex" : 6,
+					"projectIndex" : 0,
+					"source" : "apps/RefineMesh",
+					"targetIndexes" : 
+					[
+						10
+					]
+				},
+				{
+					"build" : "apps/TextureMesh",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-apps.TextureMesh-Debug-a547de30af5197d2afba.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8.2"
+					},
+					"parentIndex" : 6,
+					"projectIndex" : 0,
+					"source" : "apps/TextureMesh",
+					"targetIndexes" : 
+					[
+						12
+					]
+				},
+				{
+					"build" : "apps/TransformScene",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-apps.TransformScene-Debug-f7d3fa2d67de70d9ed75.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8.2"
+					},
+					"parentIndex" : 6,
+					"projectIndex" : 0,
+					"source" : "apps/TransformScene",
+					"targetIndexes" : 
+					[
+						13
+					]
+				},
+				{
+					"build" : "apps/Viewer",
+					"jsonFile" : "directory-apps.Viewer-Debug-ea267ab11ffbb29c560b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8.2"
+					},
+					"parentIndex" : 6,
+					"projectIndex" : 0,
+					"source" : "apps/Viewer"
+				},
+				{
+					"build" : "apps/Tests",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-apps.Tests-Debug-7f81b32bd9a24de32484.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8.2"
+					},
+					"parentIndex" : 6,
+					"projectIndex" : 0,
+					"source" : "apps/Tests",
+					"targetIndexes" : 
+					[
+						11
+					]
+				},
+				{
+					"build" : "docs",
+					"jsonFile" : "directory-docs-Debug-c463161ff6ebad611835.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8.2"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "docs"
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					],
+					"name" : "OpenMVS",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 2,
+					"id" : "Common::@d8329d7be5c0ae6550d0",
+					"jsonFile" : "target-Common-Debug-2f1b5ee5f2475a63612a.json",
+					"name" : "Common",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 11,
+					"id" : "DensifyPointCloud::@9633c932fbb4b36f90ad",
+					"jsonFile" : "target-DensifyPointCloud-Debug-a090a54bb08861e15daa.json",
+					"name" : "DensifyPointCloud",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "IO::@2c0293b5ece956bdcff0",
+					"jsonFile" : "target-IO-Debug-46f23d6ee8c682fc484c.json",
+					"name" : "IO",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 7,
+					"id" : "InterfaceCOLMAP::@5359c8c977f468eba342",
+					"jsonFile" : "target-InterfaceCOLMAP-Debug-ac3b2e3cb6e0df3d4685.json",
+					"name" : "InterfaceCOLMAP",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 9,
+					"id" : "InterfaceMVSNet::@61abcb7cb321a4a363c2",
+					"jsonFile" : "target-InterfaceMVSNet-Debug-e32ea2bca7f86a19d5ab.json",
+					"name" : "InterfaceMVSNet",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 8,
+					"id" : "InterfaceMetashape::@965d48c1297834841b8a",
+					"jsonFile" : "target-InterfaceMetashape-Debug-264bdfdcb1c25980c974.json",
+					"name" : "InterfaceMetashape",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 10,
+					"id" : "InterfacePolycam::@d9c908fdeecda5133668",
+					"jsonFile" : "target-InterfacePolycam-Debug-8856dbba10efe43f86ff.json",
+					"name" : "InterfacePolycam",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "MVS::@0592064f6b46eff0954b",
+					"jsonFile" : "target-MVS-Debug-8bac8e6a94959e369097.json",
+					"name" : "MVS",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "Math::@05af96f615edbbac028a",
+					"jsonFile" : "target-Math-Debug-0c5b8da03b348054549b.json",
+					"name" : "Math",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 12,
+					"id" : "ReconstructMesh::@ad27c8a6b414211bc46d",
+					"jsonFile" : "target-ReconstructMesh-Debug-d1d7754a485faa591ac6.json",
+					"name" : "ReconstructMesh",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 13,
+					"id" : "RefineMesh::@a9361847f935b3ce6d0f",
+					"jsonFile" : "target-RefineMesh-Debug-2d57f2f76efc23b22c7c.json",
+					"name" : "RefineMesh",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 17,
+					"id" : "Tests::@943c6aa48747101c0efc",
+					"jsonFile" : "target-Tests-Debug-9ccec532e3afeedf395a.json",
+					"name" : "Tests",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 14,
+					"id" : "TextureMesh::@6606c7f02c0b301ff49a",
+					"jsonFile" : "target-TextureMesh-Debug-81aaa33f0043deb3cf50.json",
+					"name" : "TextureMesh",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 15,
+					"id" : "TransformScene::@c3a33076498f2f366c4a",
+					"jsonFile" : "target-TransformScene-Debug-416d50ec84f46b47973a.json",
+					"name" : "TransformScene",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "pyOpenMVS::@0592064f6b46eff0954b",
+					"jsonFile" : "target-pyOpenMVS-Debug-b407aab022a9706ee1f1.json",
+					"name" : "pyOpenMVS",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-Debug-23640c545487835c3333.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/hx/HX/OpenMVS_projs4/openMVS/build",
+		"source" : "/home/hx/HX/OpenMVS_projs4/openMVS"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 4
+	}
+}

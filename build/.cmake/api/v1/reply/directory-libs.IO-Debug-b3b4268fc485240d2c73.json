@@ -1,0 +1,67 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"INSTALL"
+		],
+		"files" : 
+		[
+			"libs/IO/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 46,
+				"parent" : 0
+			}
+		]
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "/usr/local/lib/OpenMVS",
+			"paths" : 
+			[
+				"lib/libIO.a"
+			],
+			"targetId" : "IO::@2c0293b5ece956bdcff0",
+			"targetIndex" : 2,
+			"type" : "target"
+		},
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "/usr/local/include/OpenMVS/IO",
+			"paths" : 
+			[
+				"libs/IO/Common.h",
+				"libs/IO/Image.h",
+				"libs/IO/ImageBMP.h",
+				"libs/IO/ImageDDS.h",
+				"libs/IO/ImageJPG.h",
+				"libs/IO/ImagePNG.h",
+				"libs/IO/ImageSCI.h",
+				"libs/IO/ImageTGA.h",
+				"libs/IO/ImageTIFF.h",
+				"libs/IO/OBJ.h",
+				"libs/IO/PLY.h",
+				"libs/IO/TinyXML2.h",
+				"libs/IO/tiny_gltf.h"
+			],
+			"type" : "file"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "libs/IO",
+		"source" : "libs/IO"
+	}
+}

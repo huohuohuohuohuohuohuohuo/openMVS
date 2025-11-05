@@ -1,0 +1,45 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"INSTALL"
+		],
+		"files" : 
+		[
+			"apps/InterfaceCOLMAP/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 11,
+				"parent" : 0
+			}
+		]
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "bin",
+			"destination" : "/usr/local/bin/OpenMVS",
+			"paths" : 
+			[
+				"bin/InterfaceCOLMAP"
+			],
+			"targetId" : "InterfaceCOLMAP::@5359c8c977f468eba342",
+			"targetIndex" : 3,
+			"type" : "target"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "apps/InterfaceCOLMAP",
+		"source" : "apps/InterfaceCOLMAP"
+	}
+}

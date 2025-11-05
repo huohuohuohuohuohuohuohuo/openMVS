@@ -1,0 +1,125 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"INSTALL"
+		],
+		"files" : 
+		[
+			"libs/Math/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 35,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 36,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 37,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 38,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 39,
+				"parent" : 0
+			}
+		]
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "/usr/local/include/OpenMVS/Math",
+			"paths" : 
+			[
+				"libs/Math/Common.h",
+				"libs/Math/LBP.h",
+				"libs/Math/RobustNorms.h",
+				"libs/Math/SimilarityTransform.h"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 2,
+			"component" : "Unspecified",
+			"destination" : "/usr/local/include/OpenMVS/Math/IBFS",
+			"paths" : 
+			[
+				"libs/Math/IBFS/IBFS.h"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 3,
+			"component" : "Unspecified",
+			"destination" : "/usr/local/include/OpenMVS/Math/LMFit",
+			"paths" : 
+			[
+				"libs/Math/LMFit/lmmin.h"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 4,
+			"component" : "Unspecified",
+			"destination" : "/usr/local/include/OpenMVS/Math/TRWS",
+			"paths" : 
+			[
+				"libs/Math/TRWS/MRFEnergy.h",
+				"libs/Math/TRWS/MRFEnergy.inl",
+				"libs/Math/TRWS/instances.h",
+				"libs/Math/TRWS/minimize.inl",
+				"libs/Math/TRWS/ordering.inl",
+				"libs/Math/TRWS/treeProbabilities.inl",
+				"libs/Math/TRWS/typeBinary.h",
+				"libs/Math/TRWS/typeBinaryFast.h",
+				"libs/Math/TRWS/typeGeneral.h",
+				"libs/Math/TRWS/typePotts.h",
+				"libs/Math/TRWS/typeTruncatedLinear.h",
+				"libs/Math/TRWS/typeTruncatedLinear2D.h",
+				"libs/Math/TRWS/typeTruncatedQuadratic.h",
+				"libs/Math/TRWS/typeTruncatedQuadratic2D.h"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 5,
+			"component" : "Unspecified",
+			"destination" : "/usr/local/lib/OpenMVS",
+			"paths" : 
+			[
+				"lib/libMath.a"
+			],
+			"targetId" : "Math::@05af96f615edbbac028a",
+			"targetIndex" : 8,
+			"type" : "target"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "libs/Math",
+		"source" : "libs/Math"
+	}
+}
